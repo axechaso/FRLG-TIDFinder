@@ -1,0 +1,42 @@
+{
+ "targets": [
+  1357,
+  31415,
+  61743,
+  61744
+ ],
+ "selected": [
+  {
+   "target": 1357,
+   "x": 2801,
+   "y": 3546,
+   "f2": 745,
+   "start_phase": 56293,
+   "min_phase": 46576,
+   "lower_tid": 1355,
+   "slot": 2
+  },
+  {
+   "target": 61743,
+   "x": 2945,
+   "y": 5510,
+   "f2": 2565,
+   "start_phase": 46164,
+   "min_phase": 46909,
+   "lower_tid": 61737,
+   "slot": 6
+  },
+  {
+   "target": 61744,
+   "x": 2929,
+   "y": 5193,
+   "f2": 2264,
+   "start_phase": 43036,
+   "min_phase": 52044,
+   "lower_tid": 61744,
+   "slot": 0
+  }
+ ],
+ "screen_limit": 4,
+ "selection": "minimum eligible F2, then x, single baseline per pair, no substitution"
+}

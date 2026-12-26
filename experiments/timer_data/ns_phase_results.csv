@@ -1,0 +1,5 @@
+trial,arm,kind,forecast,status,story,seed,vb_start,vb_read,n,start_index,read_index,start_rfu,read_rfu,start_line,read_line,start_sound,read_sound,start_bracket,read_bracket,start_lag,read_lag,tid,start_to_line1,read_to_line1,start_phase,start_clock_error,read_phase,read_clock_error,interval,tm0_check,clock_flags,usb_reads,residual,gates_failed,exact,qualified,score
+1,A,replay,11171,captured,46,2CEE,5418,6006,588,6585,7753,1,1,204,200,200,198,6,6,101,78,11171,31591,36548,54426,0,49469,0,165161891,11171,,0,0,,True,True,replay
+2,B,new,28530,intro_miss,,2CEE,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+3,B,new,28530,captured,46,2CEE,5418,6007,589,6585,7755,1,1,204,199,200,196,6,6,101,78,28489,31591,37982,54426,0,48035,0,165441353,28489,,0,-41,,False,True,miss
+4,A,replay,11171,captured,46,2CEE,5418,6006,588,6585,7753,1,1,204,200,200,198,6,6,101,78,11171,31591,36548,54426,0,49469,0,165161891,11171,,0,0,,True,True,replay

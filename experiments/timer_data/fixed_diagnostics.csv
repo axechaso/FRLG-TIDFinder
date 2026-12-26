@@ -1,0 +1,4 @@
+﻿trial,hold_ms,tid,indices,estimated_spans,marker_frames,start_marker_calls,read_marker_calls,start_mix_line,read_mix_line,matched_boundaries,estimated_phase_difference,reference_tid,residual,start_mix_range,read_mix_range,start_mix_delta,read_mix_delta,ns_start_cycle,ns_read_cycle
+2,100,11207,"[6535,6708,6788,7704]","[90,130,588]",588,49,0,200,198,True,-4921,11396,-189,"[49280,50511]","[46816,48047]","[-257,974]","[467,1698]",,
+3,100,11171,"[6536,6709,6789,7705]","[90,130,588]",588,49,0,200,198,True,-4957,11396,-225,"[49280,50511]","[46816,48047]","[-257,974]","[467,1698]",,
+4,50,11171,"[6536,6709,6789,7705]","[90,130,588]",588,49,0,200,198,True,-4957,11395,-224,"[49280,50511]","[46816,48047]","[-257,974]","[468,1699]",,

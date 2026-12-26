@@ -1,0 +1,73 @@
+{
+ "offline": true,
+ "seed": 11502,
+ "player": "A",
+ "gender": "male",
+ "adjust": 3.5,
+ "signature": [
+  338274,
+  5,
+  12,
+  273450,
+  299130,
+  326610
+ ],
+ "story_presses": 46,
+ "require": "Identical actual down frames, identical first three holds. Exactly 3 extra game polls on final A. Unknown or torn excluded.",
+ "order": [
+  "base",
+  "probe",
+  "probe",
+  "base"
+ ],
+ "timings_only": {
+  "base": "clickSeq W100,+A,W50,-A,W1450,+A,W50,-A,W616,+PLUS,W50,-PLUS,W7584,+A,W50,-A",
+  "probe": "clickSeq W100,+A,W50,-A,W1450,+A,W50,-A,W616,+PLUS,W50,-PLUS,W7584,+A,W100,-A"
+ },
+ "hardware_hypotheses": [
+  {
+   "baseline": 11171,
+   "primary": 11172,
+   "wrap": 11156
+  },
+  {
+   "baseline": 11046,
+   "primary": 11047,
+   "wrap": 11031
+  }
+ ],
+ "emulator": [
+  {
+   "x": 2673,
+   "y": 3261,
+   "prior": 11469,
+   "width": "2225",
+   "delta": 1,
+   "target": 11470
+  },
+  {
+   "x": 2673,
+   "y": 3261,
+   "prior": 11479,
+   "width": "3336",
+   "delta": 1,
+   "target": 11480
+  },
+  {
+   "x": 2674,
+   "y": 3262,
+   "prior": 11302,
+   "width": "2225",
+   "delta": 1,
+   "target": 11303
+  },
+  {
+   "x": 2674,
+   "y": 3262,
+   "prior": 11312,
+   "width": "3336",
+   "delta": 1,
+   "target": 11313
+  }
+ ]
+}

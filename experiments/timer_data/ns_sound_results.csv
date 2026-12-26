@@ -1,0 +1,3 @@
+trial,arm,status,seed,story,tid,frames,start,read,before,window,tail,failed,after,readback
+1,A,captured,2CEE,46,11171,588,54426,49469,7020,39870,2579,[],46890,49469
+2,B,wrong_seed,E475,,,,,,,,,,,

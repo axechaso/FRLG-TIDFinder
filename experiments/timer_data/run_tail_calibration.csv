@@ -1,0 +1,2 @@
+﻿rom,x,y,f2,width,extra,start,read,stop,n,start_phase,read_phase,on,off,start_line,read_line,name,svc_cost,svc_f,keytick,keycheck,tid
+switch,2897,4534,1637,2222,0,1093337032,1553169014,1553169068,1637,48798,54028,24,24,199,203,bbff,52,1,4,5,31406

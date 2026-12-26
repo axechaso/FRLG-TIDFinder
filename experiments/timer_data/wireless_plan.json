@@ -1,0 +1,206 @@
+{
+ "targets": [
+  12345,
+  65535,
+  0,
+  520,
+  24680,
+  10000
+ ],
+ "model": "RFU, 2159 after KEYINPUT, +3 holds predicts +1 or -15",
+ "selection": "first unconfirmed character match within three shortest F2 per target, then one calibration",
+ "pool": {
+  "12345": [
+   {
+    "target": 12345,
+    "x": 2801,
+    "y": 3295,
+    "f2": 494,
+    "start_phase": 57094,
+    "min_phase": 46513,
+    "lower_tid": 12331,
+    "slot": 14
+   },
+   {
+    "target": 12345,
+    "x": 2889,
+    "y": 3425,
+    "f2": 536,
+    "start_phase": 55830,
+    "min_phase": 44104,
+    "lower_tid": 12338,
+    "slot": 7
+   },
+   {
+    "target": 12345,
+    "x": 2769,
+    "y": 3570,
+    "f2": 801,
+    "start_phase": 52172,
+    "min_phase": 51907,
+    "lower_tid": 12343,
+    "slot": 2
+   }
+  ],
+  "65535": [
+   {
+    "target": 65535,
+    "x": 2873,
+    "y": 3338,
+    "f2": 465,
+    "start_phase": 56383,
+    "min_phase": 52983,
+    "lower_tid": 65528,
+    "slot": 7
+   },
+   {
+    "target": 65535,
+    "x": 2825,
+    "y": 3332,
+    "f2": 507,
+    "start_phase": 51817,
+    "min_phase": 47268,
+    "lower_tid": 65531,
+    "slot": 4
+   },
+   {
+    "target": 65535,
+    "x": 2833,
+    "y": 3424,
+    "f2": 591,
+    "start_phase": 50391,
+    "min_phase": 43535,
+    "lower_tid": 65528,
+    "slot": 7
+   }
+  ],
+  "0": [
+   {
+    "target": 0,
+    "x": 2873,
+    "y": 3338,
+    "f2": 465,
+    "start_phase": 56383,
+    "min_phase": 52983,
+    "lower_tid": 65528,
+    "slot": 8
+   },
+   {
+    "target": 0,
+    "x": 2825,
+    "y": 3332,
+    "f2": 507,
+    "start_phase": 51817,
+    "min_phase": 47268,
+    "lower_tid": 65531,
+    "slot": 5
+   },
+   {
+    "target": 0,
+    "x": 2833,
+    "y": 3424,
+    "f2": 591,
+    "start_phase": 50391,
+    "min_phase": 43535,
+    "lower_tid": 65528,
+    "slot": 8
+   }
+  ],
+  "520": [
+   {
+    "target": 520,
+    "x": 2953,
+    "y": 3345,
+    "f2": 392,
+    "start_phase": 54869,
+    "min_phase": 44637,
+    "lower_tid": 520,
+    "slot": 0
+   },
+   {
+    "target": 520,
+    "x": 2825,
+    "y": 3384,
+    "f2": 559,
+    "start_phase": 51817,
+    "min_phase": 55727,
+    "lower_tid": 518,
+    "slot": 2
+   },
+   {
+    "target": 520,
+    "x": 2817,
+    "y": 3429,
+    "f2": 612,
+    "start_phase": 60722,
+    "min_phase": 53817,
+    "lower_tid": 519,
+    "slot": 1
+   }
+  ],
+  "24680": [
+   {
+    "target": 24680,
+    "x": 2897,
+    "y": 3296,
+    "f2": 399,
+    "start_phase": 49595,
+    "min_phase": 63323,
+    "lower_tid": 24672,
+    "slot": 8
+   },
+   {
+    "target": 24680,
+    "x": 2721,
+    "y": 3453,
+    "f2": 732,
+    "start_phase": 52775,
+    "min_phase": 48015,
+    "lower_tid": 24680,
+    "slot": 0
+   },
+   {
+    "target": 24680,
+    "x": 2825,
+    "y": 3630,
+    "f2": 805,
+    "start_phase": 51817,
+    "min_phase": 54414,
+    "lower_tid": 24677,
+    "slot": 3
+   }
+  ],
+  "10000": [
+   {
+    "target": 10000,
+    "x": 2937,
+    "y": 3574,
+    "f2": 637,
+    "start_phase": 53300,
+    "min_phase": 45813,
+    "lower_tid": 9985,
+    "slot": 15
+   },
+   {
+    "target": 10000,
+    "x": 2873,
+    "y": 3566,
+    "f2": 693,
+    "start_phase": 56383,
+    "min_phase": 47369,
+    "lower_tid": 9994,
+    "slot": 6
+   },
+   {
+    "target": 10000,
+    "x": 2849,
+    "y": 3618,
+    "f2": 769,
+    "start_phase": 47509,
+    "min_phase": 55130,
+    "lower_tid": 9989,
+    "slot": 11
+   }
+  ]
+ }
+}

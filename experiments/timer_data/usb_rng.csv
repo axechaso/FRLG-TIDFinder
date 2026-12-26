@@ -1,0 +1,13 @@
+﻿host,tid,start,end,vb,steps
+Switch,11171,进取名,首字,90,173
+Switch,11171,首字,START,40,80
+Switch,11171,START,结束 A,458,916
+Switch,11046,进取名,首字,90,173
+Switch,11046,首字,START,40,80
+Switch,11046,START,结束 A,458,916
+Switch,11171,进取名,首字,90,173
+Switch,11171,首字,START,40,80
+Switch,11171,START,结束 A,458,916
+Switch,11171,进取名,首字,90,173
+Switch,11171,首字,START,40,80
+Switch,11171,START,结束 A,458,916

@@ -1,0 +1,179 @@
+{
+ "targets": [
+  1357,
+  31415,
+  61743,
+  61744
+ ],
+ "pool": [
+  [
+   {
+    "target": 1357,
+    "x": 2897,
+    "y": 3404,
+    "f2": 507,
+    "start_phase": 48798,
+    "min_phase": 45605,
+    "lower_tid": 1351,
+    "slot": 6
+   },
+   {
+    "target": 1357,
+    "x": 2801,
+    "y": 3546,
+    "f2": 745,
+    "start_phase": 56293,
+    "min_phase": 46576,
+    "lower_tid": 1355,
+    "slot": 2
+   },
+   {
+    "target": 1357,
+    "x": 2761,
+    "y": 3575,
+    "f2": 814,
+    "start_phase": 39305,
+    "min_phase": 46420,
+    "lower_tid": 1355,
+    "slot": 2
+   },
+   {
+    "target": 1357,
+    "x": 2753,
+    "y": 3794,
+    "f2": 1041,
+    "start_phase": 43671,
+    "min_phase": 53913,
+    "lower_tid": 1346,
+    "slot": 11
+   }
+  ],
+  [
+   {
+    "target": 31415,
+    "x": 2841,
+    "y": 3381,
+    "f2": 540,
+    "start_phase": 55066,
+    "min_phase": 52941,
+    "lower_tid": 31411,
+    "slot": 4
+   },
+   {
+    "target": 31415,
+    "x": 2857,
+    "y": 3677,
+    "f2": 820,
+    "start_phase": 55633,
+    "min_phase": 45828,
+    "lower_tid": 31411,
+    "slot": 4
+   },
+   {
+    "target": 31415,
+    "x": 2905,
+    "y": 3917,
+    "f2": 1012,
+    "start_phase": 57609,
+    "min_phase": 51897,
+    "lower_tid": 31408,
+    "slot": 7
+   },
+   {
+    "target": 31415,
+    "x": 2729,
+    "y": 3901,
+    "f2": 1172,
+    "start_phase": 39786,
+    "min_phase": 48410,
+    "lower_tid": 31408,
+    "slot": 7
+   }
+  ],
+  [
+   {
+    "target": 61743,
+    "x": 2945,
+    "y": 5510,
+    "f2": 2565,
+    "start_phase": 46164,
+    "min_phase": 46909,
+    "lower_tid": 61737,
+    "slot": 6
+   },
+   {
+    "target": 61743,
+    "x": 2905,
+    "y": 5537,
+    "f2": 2632,
+    "start_phase": 57609,
+    "min_phase": 47152,
+    "lower_tid": 61735,
+    "slot": 8
+   },
+   {
+    "target": 61743,
+    "x": 2929,
+    "y": 5595,
+    "f2": 2666,
+    "start_phase": 43036,
+    "min_phase": 50379,
+    "lower_tid": 61743,
+    "slot": 0
+   },
+   {
+    "target": 61743,
+    "x": 2913,
+    "y": 5788,
+    "f2": 2875,
+    "start_phase": 42804,
+    "min_phase": 63134,
+    "lower_tid": 61738,
+    "slot": 5
+   }
+  ],
+  [
+   {
+    "target": 61744,
+    "x": 2929,
+    "y": 5193,
+    "f2": 2264,
+    "start_phase": 43036,
+    "min_phase": 52044,
+    "lower_tid": 61744,
+    "slot": 0
+   },
+   {
+    "target": 61744,
+    "x": 2945,
+    "y": 5510,
+    "f2": 2565,
+    "start_phase": 46164,
+    "min_phase": 46909,
+    "lower_tid": 61737,
+    "slot": 7
+   },
+   {
+    "target": 61744,
+    "x": 2905,
+    "y": 5537,
+    "f2": 2632,
+    "start_phase": 57609,
+    "min_phase": 47152,
+    "lower_tid": 61735,
+    "slot": 9
+   },
+   {
+    "target": 61744,
+    "x": 2929,
+    "y": 5595,
+    "f2": 2666,
+    "start_phase": 43036,
+    "min_phase": 50379,
+    "lower_tid": 61743,
+    "slot": 1
+   }
+  ]
+ ],
+ "rule": "first candidate whose character input window equals idle, no TID read"
+}

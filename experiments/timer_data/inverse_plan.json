@@ -1,0 +1,923 @@
+{
+ "rom": "switch",
+ "name": "A",
+ "gender": "male",
+ "seed": 11502,
+ "selection": "shortest F2 then x, one anchor per target even if its result is unusable",
+ "anchor_width": "2222",
+ "adjustment": "-5 per frame, fit only 2673/3261, use 3..16 frames for blind tests",
+ "bins": {
+  "12345": [
+   {
+    "target": 12345,
+    "x": 2809,
+    "y": 3348,
+    "f2": 539,
+    "start_phase": 58763,
+    "min_phase": 56317,
+    "lower_tid": 12338,
+    "slot": 7
+   },
+   {
+    "target": 12345,
+    "x": 2745,
+    "y": 3297,
+    "f2": 552,
+    "start_phase": 38515,
+    "min_phase": 54438,
+    "lower_tid": 12339,
+    "slot": 6
+   },
+   {
+    "target": 12345,
+    "x": 2913,
+    "y": 3619,
+    "f2": 706,
+    "start_phase": 42804,
+    "min_phase": 54502,
+    "lower_tid": 12338,
+    "slot": 7
+   },
+   {
+    "target": 12345,
+    "x": 2801,
+    "y": 3634,
+    "f2": 833,
+    "start_phase": 56293,
+    "min_phase": 45787,
+    "lower_tid": 12342,
+    "slot": 3
+   },
+   {
+    "target": 12345,
+    "x": 2745,
+    "y": 3769,
+    "f2": 1024,
+    "start_phase": 38515,
+    "min_phase": 50853,
+    "lower_tid": 12338,
+    "slot": 7
+   },
+   {
+    "target": 12345,
+    "x": 2777,
+    "y": 4001,
+    "f2": 1224,
+    "start_phase": 50227,
+    "min_phase": 47715,
+    "lower_tid": 12336,
+    "slot": 9
+   },
+   {
+    "target": 12345,
+    "x": 2785,
+    "y": 4327,
+    "f2": 1542,
+    "start_phase": 54073,
+    "min_phase": 52196,
+    "lower_tid": 12331,
+    "slot": 14
+   },
+   {
+    "target": 12345,
+    "x": 2889,
+    "y": 4641,
+    "f2": 1752,
+    "start_phase": 54884,
+    "min_phase": 47257,
+    "lower_tid": 12341,
+    "slot": 4
+   },
+   {
+    "target": 12345,
+    "x": 2897,
+    "y": 4652,
+    "f2": 1755,
+    "start_phase": 48798,
+    "min_phase": 50446,
+    "lower_tid": 12336,
+    "slot": 9
+   },
+   {
+    "target": 12345,
+    "x": 2833,
+    "y": 4728,
+    "f2": 1895,
+    "start_phase": 49663,
+    "min_phase": 47474,
+    "lower_tid": 12339,
+    "slot": 6
+   },
+   {
+    "target": 12345,
+    "x": 2713,
+    "y": 4622,
+    "f2": 1909,
+    "start_phase": 46530,
+    "min_phase": 43950,
+    "lower_tid": 12332,
+    "slot": 13
+   },
+   {
+    "target": 12345,
+    "x": 2825,
+    "y": 4741,
+    "f2": 1916,
+    "start_phase": 51034,
+    "min_phase": 48267,
+    "lower_tid": 12337,
+    "slot": 8
+   },
+   {
+    "target": 12345,
+    "x": 2753,
+    "y": 4850,
+    "f2": 2097,
+    "start_phase": 43671,
+    "min_phase": 54666,
+    "lower_tid": 12339,
+    "slot": 6
+   }
+  ],
+  "65535": [
+   {
+    "target": 65535,
+    "x": 2937,
+    "y": 3493,
+    "f2": 556,
+    "start_phase": 52535,
+    "min_phase": 46639,
+    "lower_tid": 65528,
+    "slot": 7
+   },
+   {
+    "target": 65535,
+    "x": 2729,
+    "y": 3396,
+    "f2": 667,
+    "start_phase": 39786,
+    "min_phase": 49569,
+    "lower_tid": 65527,
+    "slot": 8
+   },
+   {
+    "target": 65535,
+    "x": 2737,
+    "y": 3432,
+    "f2": 695,
+    "start_phase": 38173,
+    "min_phase": 47183,
+    "lower_tid": 65522,
+    "slot": 13
+   },
+   {
+    "target": 65535,
+    "x": 2833,
+    "y": 3637,
+    "f2": 804,
+    "start_phase": 49663,
+    "min_phase": 46327,
+    "lower_tid": 65528,
+    "slot": 7
+   },
+   {
+    "target": 65535,
+    "x": 2721,
+    "y": 3626,
+    "f2": 905,
+    "start_phase": 52034,
+    "min_phase": 55296,
+    "lower_tid": 65534,
+    "slot": 1
+   },
+   {
+    "target": 65535,
+    "x": 2825,
+    "y": 3951,
+    "f2": 1126,
+    "start_phase": 51034,
+    "min_phase": 38873,
+    "lower_tid": 65535,
+    "slot": 0
+   },
+   {
+    "target": 65535,
+    "x": 2769,
+    "y": 3898,
+    "f2": 1129,
+    "start_phase": 51410,
+    "min_phase": 48522,
+    "lower_tid": 65528,
+    "slot": 7
+   },
+   {
+    "target": 65535,
+    "x": 2841,
+    "y": 4414,
+    "f2": 1573,
+    "start_phase": 55066,
+    "min_phase": 49359,
+    "lower_tid": 65525,
+    "slot": 10
+   },
+   {
+    "target": 65535,
+    "x": 2769,
+    "y": 4401,
+    "f2": 1632,
+    "start_phase": 51410,
+    "min_phase": 53455,
+    "lower_tid": 65533,
+    "slot": 2
+   },
+   {
+    "target": 65535,
+    "x": 2873,
+    "y": 4509,
+    "f2": 1636,
+    "start_phase": 55619,
+    "min_phase": 48189,
+    "lower_tid": 65530,
+    "slot": 5
+   },
+   {
+    "target": 65535,
+    "x": 2881,
+    "y": 4643,
+    "f2": 1762,
+    "start_phase": 55718,
+    "min_phase": 44830,
+    "lower_tid": 65528,
+    "slot": 7
+   },
+   {
+    "target": 65535,
+    "x": 2769,
+    "y": 4611,
+    "f2": 1842,
+    "start_phase": 51410,
+    "min_phase": 47686,
+    "lower_tid": 65524,
+    "slot": 11
+   }
+  ],
+  "0": [
+   {
+    "target": 0,
+    "x": 2937,
+    "y": 3493,
+    "f2": 556,
+    "start_phase": 52535,
+    "min_phase": 46639,
+    "lower_tid": 65528,
+    "slot": 8
+   },
+   {
+    "target": 0,
+    "x": 2729,
+    "y": 3396,
+    "f2": 667,
+    "start_phase": 39786,
+    "min_phase": 49569,
+    "lower_tid": 65527,
+    "slot": 9
+   },
+   {
+    "target": 0,
+    "x": 2737,
+    "y": 3432,
+    "f2": 695,
+    "start_phase": 38173,
+    "min_phase": 47183,
+    "lower_tid": 65522,
+    "slot": 14
+   },
+   {
+    "target": 0,
+    "x": 2833,
+    "y": 3637,
+    "f2": 804,
+    "start_phase": 49663,
+    "min_phase": 46327,
+    "lower_tid": 65528,
+    "slot": 8
+   },
+   {
+    "target": 0,
+    "x": 2721,
+    "y": 3626,
+    "f2": 905,
+    "start_phase": 52034,
+    "min_phase": 55296,
+    "lower_tid": 65534,
+    "slot": 2
+   },
+   {
+    "target": 0,
+    "x": 2825,
+    "y": 3951,
+    "f2": 1126,
+    "start_phase": 51034,
+    "min_phase": 38873,
+    "lower_tid": 65535,
+    "slot": 1
+   },
+   {
+    "target": 0,
+    "x": 2769,
+    "y": 3898,
+    "f2": 1129,
+    "start_phase": 51410,
+    "min_phase": 48522,
+    "lower_tid": 65528,
+    "slot": 8
+   },
+   {
+    "target": 0,
+    "x": 2865,
+    "y": 4221,
+    "f2": 1356,
+    "start_phase": 47753,
+    "min_phase": 48009,
+    "lower_tid": 0,
+    "slot": 0
+   },
+   {
+    "target": 0,
+    "x": 2753,
+    "y": 4161,
+    "f2": 1408,
+    "start_phase": 43671,
+    "min_phase": 51863,
+    "lower_tid": 0,
+    "slot": 0
+   },
+   {
+    "target": 0,
+    "x": 2841,
+    "y": 4414,
+    "f2": 1573,
+    "start_phase": 55066,
+    "min_phase": 49359,
+    "lower_tid": 65525,
+    "slot": 11
+   },
+   {
+    "target": 0,
+    "x": 2769,
+    "y": 4401,
+    "f2": 1632,
+    "start_phase": 51410,
+    "min_phase": 53455,
+    "lower_tid": 65533,
+    "slot": 3
+   },
+   {
+    "target": 0,
+    "x": 2873,
+    "y": 4509,
+    "f2": 1636,
+    "start_phase": 55619,
+    "min_phase": 48189,
+    "lower_tid": 65530,
+    "slot": 6
+   },
+   {
+    "target": 0,
+    "x": 2881,
+    "y": 4643,
+    "f2": 1762,
+    "start_phase": 55718,
+    "min_phase": 44830,
+    "lower_tid": 65528,
+    "slot": 8
+   },
+   {
+    "target": 0,
+    "x": 2769,
+    "y": 4611,
+    "f2": 1842,
+    "start_phase": 51410,
+    "min_phase": 47686,
+    "lower_tid": 65524,
+    "slot": 12
+   }
+  ],
+  "520": [
+   {
+    "target": 520,
+    "x": 2953,
+    "y": 3345,
+    "f2": 392,
+    "start_phase": 54100,
+    "min_phase": 43861,
+    "lower_tid": 513,
+    "slot": 7
+   },
+   {
+    "target": 520,
+    "x": 2865,
+    "y": 3288,
+    "f2": 423,
+    "start_phase": 47753,
+    "min_phase": 46033,
+    "lower_tid": 520,
+    "slot": 0
+   },
+   {
+    "target": 520,
+    "x": 2825,
+    "y": 3290,
+    "f2": 465,
+    "start_phase": 51034,
+    "min_phase": 48152,
+    "lower_tid": 510,
+    "slot": 10
+   },
+   {
+    "target": 520,
+    "x": 2769,
+    "y": 3402,
+    "f2": 633,
+    "start_phase": 51410,
+    "min_phase": 43921,
+    "lower_tid": 511,
+    "slot": 9
+   },
+   {
+    "target": 520,
+    "x": 2833,
+    "y": 3522,
+    "f2": 689,
+    "start_phase": 49663,
+    "min_phase": 40641,
+    "lower_tid": 514,
+    "slot": 6
+   },
+   {
+    "target": 520,
+    "x": 2865,
+    "y": 3613,
+    "f2": 748,
+    "start_phase": 47753,
+    "min_phase": 46477,
+    "lower_tid": 516,
+    "slot": 4
+   },
+   {
+    "target": 520,
+    "x": 2745,
+    "y": 3548,
+    "f2": 803,
+    "start_phase": 38515,
+    "min_phase": 54450,
+    "lower_tid": 511,
+    "slot": 9
+   },
+   {
+    "target": 520,
+    "x": 2729,
+    "y": 3588,
+    "f2": 859,
+    "start_phase": 39786,
+    "min_phase": 54186,
+    "lower_tid": 512,
+    "slot": 8
+   },
+   {
+    "target": 520,
+    "x": 2937,
+    "y": 4024,
+    "f2": 1087,
+    "start_phase": 52535,
+    "min_phase": 51312,
+    "lower_tid": 505,
+    "slot": 15
+   },
+   {
+    "target": 520,
+    "x": 2785,
+    "y": 3883,
+    "f2": 1098,
+    "start_phase": 54073,
+    "min_phase": 43192,
+    "lower_tid": 511,
+    "slot": 9
+   },
+   {
+    "target": 520,
+    "x": 2769,
+    "y": 3922,
+    "f2": 1153,
+    "start_phase": 51410,
+    "min_phase": 57742,
+    "lower_tid": 508,
+    "slot": 12
+   },
+   {
+    "target": 520,
+    "x": 2801,
+    "y": 3972,
+    "f2": 1171,
+    "start_phase": 56293,
+    "min_phase": 52779,
+    "lower_tid": 518,
+    "slot": 2
+   },
+   {
+    "target": 520,
+    "x": 2873,
+    "y": 4209,
+    "f2": 1336,
+    "start_phase": 55619,
+    "min_phase": 38205,
+    "lower_tid": 506,
+    "slot": 14
+   },
+   {
+    "target": 520,
+    "x": 2929,
+    "y": 4330,
+    "f2": 1401,
+    "start_phase": 43036,
+    "min_phase": 51931,
+    "lower_tid": 511,
+    "slot": 9
+   },
+   {
+    "target": 520,
+    "x": 2737,
+    "y": 4655,
+    "f2": 1918,
+    "start_phase": 38173,
+    "min_phase": 51621,
+    "lower_tid": 520,
+    "slot": 0
+   },
+   {
+    "target": 520,
+    "x": 2921,
+    "y": 4857,
+    "f2": 1936,
+    "start_phase": 43096,
+    "min_phase": 46676,
+    "lower_tid": 508,
+    "slot": 12
+   },
+   {
+    "target": 520,
+    "x": 2857,
+    "y": 4860,
+    "f2": 2003,
+    "start_phase": 55633,
+    "min_phase": 48018,
+    "lower_tid": 513,
+    "slot": 7
+   },
+   {
+    "target": 520,
+    "x": 2713,
+    "y": 4803,
+    "f2": 2090,
+    "start_phase": 46530,
+    "min_phase": 45888,
+    "lower_tid": 510,
+    "slot": 10
+   }
+  ],
+  "24680": [
+   {
+    "target": 24680,
+    "x": 2897,
+    "y": 3307,
+    "f2": 410,
+    "start_phase": 48798,
+    "min_phase": 52866,
+    "lower_tid": 24676,
+    "slot": 4
+   },
+   {
+    "target": 24680,
+    "x": 2921,
+    "y": 3383,
+    "f2": 462,
+    "start_phase": 43096,
+    "min_phase": 55098,
+    "lower_tid": 24674,
+    "slot": 6
+   },
+   {
+    "target": 24680,
+    "x": 2929,
+    "y": 3395,
+    "f2": 466,
+    "start_phase": 43036,
+    "min_phase": 45557,
+    "lower_tid": 24665,
+    "slot": 15
+   },
+   {
+    "target": 24680,
+    "x": 2881,
+    "y": 3445,
+    "f2": 564,
+    "start_phase": 55718,
+    "min_phase": 55563,
+    "lower_tid": 24677,
+    "slot": 3
+   },
+   {
+    "target": 24680,
+    "x": 2913,
+    "y": 3550,
+    "f2": 637,
+    "start_phase": 42804,
+    "min_phase": 50007,
+    "lower_tid": 24675,
+    "slot": 5
+   },
+   {
+    "target": 24680,
+    "x": 2905,
+    "y": 3588,
+    "f2": 683,
+    "start_phase": 57609,
+    "min_phase": 54186,
+    "lower_tid": 24673,
+    "slot": 7
+   },
+   {
+    "target": 24680,
+    "x": 2769,
+    "y": 3536,
+    "f2": 767,
+    "start_phase": 51410,
+    "min_phase": 45689,
+    "lower_tid": 24679,
+    "slot": 1
+   },
+   {
+    "target": 24680,
+    "x": 2793,
+    "y": 3711,
+    "f2": 918,
+    "start_phase": 60554,
+    "min_phase": 41318,
+    "lower_tid": 24668,
+    "slot": 12
+   },
+   {
+    "target": 24680,
+    "x": 2721,
+    "y": 3642,
+    "f2": 921,
+    "start_phase": 52034,
+    "min_phase": 42081,
+    "lower_tid": 24671,
+    "slot": 9
+   },
+   {
+    "target": 24680,
+    "x": 2881,
+    "y": 4085,
+    "f2": 1204,
+    "start_phase": 55718,
+    "min_phase": 47370,
+    "lower_tid": 24676,
+    "slot": 4
+   },
+   {
+    "target": 24680,
+    "x": 2873,
+    "y": 4122,
+    "f2": 1249,
+    "start_phase": 55619,
+    "min_phase": 55400,
+    "lower_tid": 24677,
+    "slot": 3
+   },
+   {
+    "target": 24680,
+    "x": 2897,
+    "y": 4192,
+    "f2": 1295,
+    "start_phase": 48798,
+    "min_phase": 37943,
+    "lower_tid": 24665,
+    "slot": 15
+   },
+   {
+    "target": 24680,
+    "x": 2841,
+    "y": 4188,
+    "f2": 1347,
+    "start_phase": 55066,
+    "min_phase": 52150,
+    "lower_tid": 24668,
+    "slot": 12
+   },
+   {
+    "target": 24680,
+    "x": 2913,
+    "y": 4350,
+    "f2": 1437,
+    "start_phase": 42804,
+    "min_phase": 56147,
+    "lower_tid": 24671,
+    "slot": 9
+   },
+   {
+    "target": 24680,
+    "x": 2945,
+    "y": 4449,
+    "f2": 1504,
+    "start_phase": 46164,
+    "min_phase": 48306,
+    "lower_tid": 24670,
+    "slot": 10
+   },
+   {
+    "target": 24680,
+    "x": 2769,
+    "y": 4329,
+    "f2": 1560,
+    "start_phase": 51410,
+    "min_phase": 52018,
+    "lower_tid": 24672,
+    "slot": 8
+   },
+   {
+    "target": 24680,
+    "x": 2761,
+    "y": 4485,
+    "f2": 1724,
+    "start_phase": 39305,
+    "min_phase": 44783,
+    "lower_tid": 24678,
+    "slot": 2
+   },
+   {
+    "target": 24680,
+    "x": 2825,
+    "y": 4683,
+    "f2": 1858,
+    "start_phase": 51034,
+    "min_phase": 34106,
+    "lower_tid": 24672,
+    "slot": 8
+   },
+   {
+    "target": 24680,
+    "x": 2865,
+    "y": 4837,
+    "f2": 1972,
+    "start_phase": 47753,
+    "min_phase": 55787,
+    "lower_tid": 24674,
+    "slot": 6
+   },
+   {
+    "target": 24680,
+    "x": 2737,
+    "y": 4726,
+    "f2": 1989,
+    "start_phase": 38173,
+    "min_phase": 55099,
+    "lower_tid": 24670,
+    "slot": 10
+   }
+  ],
+  "10000": [
+   {
+    "target": 10000,
+    "x": 2905,
+    "y": 3437,
+    "f2": 532,
+    "start_phase": 57609,
+    "min_phase": 53012,
+    "lower_tid": 9995,
+    "slot": 5
+   },
+   {
+    "target": 10000,
+    "x": 2769,
+    "y": 3640,
+    "f2": 871,
+    "start_phase": 51410,
+    "min_phase": 46877,
+    "lower_tid": 9995,
+    "slot": 5
+   },
+   {
+    "target": 10000,
+    "x": 2801,
+    "y": 3711,
+    "f2": 910,
+    "start_phase": 56293,
+    "min_phase": 41318,
+    "lower_tid": 9985,
+    "slot": 15
+   },
+   {
+    "target": 10000,
+    "x": 2761,
+    "y": 3771,
+    "f2": 1010,
+    "start_phase": 39305,
+    "min_phase": 49678,
+    "lower_tid": 9989,
+    "slot": 11
+   },
+   {
+    "target": 10000,
+    "x": 2921,
+    "y": 3973,
+    "f2": 1052,
+    "start_phase": 43096,
+    "min_phase": 52319,
+    "lower_tid": 9991,
+    "slot": 9
+   },
+   {
+    "target": 10000,
+    "x": 2937,
+    "y": 4126,
+    "f2": 1189,
+    "start_phase": 52535,
+    "min_phase": 48644,
+    "lower_tid": 9997,
+    "slot": 3
+   },
+   {
+    "target": 10000,
+    "x": 2793,
+    "y": 3993,
+    "f2": 1200,
+    "start_phase": 60554,
+    "min_phase": 46991,
+    "lower_tid": 9989,
+    "slot": 11
+   },
+   {
+    "target": 10000,
+    "x": 2769,
+    "y": 4066,
+    "f2": 1297,
+    "start_phase": 51410,
+    "min_phase": 53918,
+    "lower_tid": 9996,
+    "slot": 4
+   },
+   {
+    "target": 10000,
+    "x": 2825,
+    "y": 4157,
+    "f2": 1332,
+    "start_phase": 51034,
+    "min_phase": 52584,
+    "lower_tid": 9998,
+    "slot": 2
+   },
+   {
+    "target": 10000,
+    "x": 2921,
+    "y": 4326,
+    "f2": 1405,
+    "start_phase": 43096,
+    "min_phase": 52007,
+    "lower_tid": 9999,
+    "slot": 1
+   },
+   {
+    "target": 10000,
+    "x": 2785,
+    "y": 4278,
+    "f2": 1493,
+    "start_phase": 54073,
+    "min_phase": 51195,
+    "lower_tid": 9986,
+    "slot": 14
+   },
+   {
+    "target": 10000,
+    "x": 2889,
+    "y": 4571,
+    "f2": 1682,
+    "start_phase": 54884,
+    "min_phase": 46831,
+    "lower_tid": 9995,
+    "slot": 5
+   },
+   {
+    "target": 10000,
+    "x": 2881,
+    "y": 4633,
+    "f2": 1752,
+    "start_phase": 55718,
+    "min_phase": 45750,
+    "lower_tid": 10000,
+    "slot": 0
+   }
+  ]
+ }
+}

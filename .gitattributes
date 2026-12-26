@@ -1,0 +1,2 @@
+# Preserve exact bytes of frozen plans and experimental data across checkouts.
+* -text

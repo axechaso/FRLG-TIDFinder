@@ -1,0 +1,20 @@
+{
+ "targets": [
+  31415
+ ],
+ "selected": [
+  {
+   "target": 31415,
+   "x": 2897,
+   "y": 4534,
+   "f2": 1637,
+   "start_phase": 48798,
+   "min_phase": 54026,
+   "lower_tid": 31404,
+   "slot": 11
+  }
+ ],
+ "screen_limit": 4,
+ "skip": 4,
+ "selection": "minimum eligible F2, then x, single baseline per pair, no substitution"
+}

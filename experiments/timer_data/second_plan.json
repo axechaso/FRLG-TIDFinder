@@ -1,0 +1,69 @@
+{
+ "choices": [
+  {
+   "target": 12345,
+   "x": 2745,
+   "y": 3297,
+   "f2": 552,
+   "start_phase": 38515,
+   "min_phase": 54438,
+   "lower_tid": 12339,
+   "slot": 6
+  },
+  {
+   "target": 10000,
+   "x": 2769,
+   "y": 3640,
+   "f2": 871,
+   "start_phase": 51410,
+   "min_phase": 46877,
+   "lower_tid": 9995,
+   "slot": 5
+  },
+  {
+   "target": 65535,
+   "x": 2737,
+   "y": 3432,
+   "f2": 695,
+   "start_phase": 38173,
+   "min_phase": 47183,
+   "lower_tid": 65522,
+   "slot": 13
+  },
+  {
+   "target": 0,
+   "x": 2737,
+   "y": 3432,
+   "f2": 695,
+   "start_phase": 38173,
+   "min_phase": 47183,
+   "lower_tid": 65522,
+   "slot": 14
+  },
+  {
+   "target": 65535,
+   "x": 2833,
+   "y": 3637,
+   "f2": 804,
+   "start_phase": 49663,
+   "min_phase": 46327,
+   "lower_tid": 65528,
+   "slot": 7
+  },
+  {
+   "target": 0,
+   "x": 2833,
+   "y": 3637,
+   "f2": 804,
+   "start_phase": 49663,
+   "min_phase": 46327,
+   "lower_tid": 65528,
+   "slot": 8
+  }
+ ],
+ "rule": "Use the first remaining F2 per target if unconfirmed character shift == 0. No replacement after calibration.",
+ "low": 1826,
+ "anchor": "2222",
+ "refuse": "target reproduced, or outside the 16 possible outcomes",
+ "width": "3..16 for last A. For +15 extra, extend the first letter A by one and the last A by 14."
+}

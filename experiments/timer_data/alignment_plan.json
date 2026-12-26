@@ -1,0 +1,254 @@
+[
+ {
+  "round": 1,
+  "mode": "alignment",
+  "arm": "base",
+  "program": "clickSeq W100,+A,W50,-A,W1450,+A,W50,-A,W612,+PLUS,W50,-PLUS,W7582,+A,W50,-A",
+  "hold_ms": 50,
+  "f1": 2673,
+  "f2": 588,
+  "seed_goal": 11502,
+  "adjust": 3.5,
+  "first_three_ms": 50,
+  "rule": "keep wrong beat as diagnostics only",
+  "hypotheses": [
+   [
+    [
+     6536,
+     6709,
+     6789,
+     7705
+    ],
+    50,
+    11171,
+    11172
+   ],
+   [
+    [
+     6538,
+     6711,
+     6791,
+     7707
+    ],
+    50,
+    11046,
+    11047
+   ],
+   [
+    [
+     6536,
+     6709,
+     6791,
+     7707
+    ],
+    100,
+    28489,
+    28488
+   ]
+  ],
+  "on_ms": [
+   0,
+   1500,
+   2162,
+   9794
+  ],
+  "require_signature": [
+   338274,
+   5,
+   12,
+   273450,
+   299130,
+   326610
+  ],
+  "story_count": 46
+ },
+ {
+  "round": 2,
+  "mode": "alignment",
+  "arm": "probe",
+  "program": "clickSeq W100,+A,W50,-A,W1450,+A,W50,-A,W612,+PLUS,W50,-PLUS,W7582,+A,W100,-A",
+  "hold_ms": 100,
+  "f1": 2673,
+  "f2": 588,
+  "seed_goal": 11502,
+  "adjust": 3.5,
+  "first_three_ms": 50,
+  "rule": "keep wrong beat as diagnostics only",
+  "hypotheses": [
+   [
+    [
+     6536,
+     6709,
+     6789,
+     7705
+    ],
+    50,
+    11171,
+    11172
+   ],
+   [
+    [
+     6538,
+     6711,
+     6791,
+     7707
+    ],
+    50,
+    11046,
+    11047
+   ],
+   [
+    [
+     6536,
+     6709,
+     6791,
+     7707
+    ],
+    100,
+    28489,
+    28488
+   ]
+  ],
+  "on_ms": [
+   0,
+   1500,
+   2162,
+   9794
+  ],
+  "require_signature": [
+   338274,
+   5,
+   12,
+   273450,
+   299130,
+   326610
+  ],
+  "story_count": 46
+ },
+ {
+  "round": 3,
+  "mode": "alignment",
+  "arm": "probe",
+  "program": "clickSeq W100,+A,W50,-A,W1450,+A,W50,-A,W612,+PLUS,W50,-PLUS,W7582,+A,W100,-A",
+  "hold_ms": 100,
+  "f1": 2673,
+  "f2": 588,
+  "seed_goal": 11502,
+  "adjust": 3.5,
+  "first_three_ms": 50,
+  "rule": "keep wrong beat as diagnostics only",
+  "hypotheses": [
+   [
+    [
+     6536,
+     6709,
+     6789,
+     7705
+    ],
+    50,
+    11171,
+    11172
+   ],
+   [
+    [
+     6538,
+     6711,
+     6791,
+     7707
+    ],
+    50,
+    11046,
+    11047
+   ],
+   [
+    [
+     6536,
+     6709,
+     6791,
+     7707
+    ],
+    100,
+    28489,
+    28488
+   ]
+  ],
+  "on_ms": [
+   0,
+   1500,
+   2162,
+   9794
+  ],
+  "require_signature": [
+   338274,
+   5,
+   12,
+   273450,
+   299130,
+   326610
+  ],
+  "story_count": 46
+ },
+ {
+  "round": 4,
+  "mode": "alignment",
+  "arm": "base",
+  "program": "clickSeq W100,+A,W50,-A,W1450,+A,W50,-A,W612,+PLUS,W50,-PLUS,W7582,+A,W50,-A",
+  "hold_ms": 50,
+  "f1": 2673,
+  "f2": 588,
+  "seed_goal": 11502,
+  "adjust": 3.5,
+  "first_three_ms": 50,
+  "rule": "keep wrong beat as diagnostics only",
+  "hypotheses": [
+   [
+    [
+     6536,
+     6709,
+     6789,
+     7705
+    ],
+    50,
+    11171,
+    11172
+   ],
+   [
+    [
+     6538,
+     6711,
+     6791,
+     7707
+    ],
+    50,
+    11046,
+    11047
+   ],
+   [
+    [
+     6536,
+     6709,
+     6791,
+     7707
+    ],
+    100,
+    28489,
+    28488
+   ]
+  ],
+  "on_ms": [
+   0,
+   1500,
+   2162,
+   9794
+  ],
+  "require_signature": [
+   338274,
+   5,
+   12,
+   273450,
+   299130,
+   326610
+  ],
+  "story_count": 46
+ }
+]

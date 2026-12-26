@@ -1,0 +1,135 @@
+{
+  "common": {
+    "seed": 11502,
+    "player": "A",
+    "gender": "male",
+    "f1": 2673,
+    "adjust": 3.5,
+    "signature": [
+      338274,
+      5,
+      12,
+      273450,
+      299130,
+      326610
+    ],
+    "story": 46,
+    "local_sha256": "c0fa5c48caf0319e60d0fa3f818cf8aa76444e43785a07f74eb8a4f5fdd1c334"
+  },
+  "inputs": [
+    {
+      "round": 1,
+      "arm": "A",
+      "down_ms": [
+        0,
+        1500,
+        2162,
+        9794
+      ],
+      "hold_ms": 50,
+      "program": "clickSeq W100,+A,W50,-A,W1450,+A,W50,-A,W612,+PLUS,W50,-PLUS,W7582,+A,W50,-A",
+      "f2": 588,
+      "forecast": 11171,
+      "kind": "replay",
+      "expected_vb": [
+        5418,
+        6006
+      ],
+      "rng_steps": [
+        6585,
+        7753
+      ]
+    },
+    {
+      "round": 2,
+      "arm": "B",
+      "down_ms": [
+        0,
+        1500,
+        2162,
+        9811
+      ],
+      "hold_ms": 50,
+      "program": "clickSeq W100,+A,W50,-A,W1450,+A,W50,-A,W612,+PLUS,W50,-PLUS,W7599,+A,W50,-A",
+      "f2": 589,
+      "forecast": 28530,
+      "kind": "new",
+      "expected_vb": [
+        5418,
+        6007
+      ],
+      "rng_steps": [
+        6585,
+        7755
+      ]
+    },
+    {
+      "round": 3,
+      "arm": "B",
+      "down_ms": [
+        0,
+        1500,
+        2162,
+        9811
+      ],
+      "hold_ms": 50,
+      "program": "clickSeq W100,+A,W50,-A,W1450,+A,W50,-A,W612,+PLUS,W50,-PLUS,W7599,+A,W50,-A",
+      "f2": 589,
+      "forecast": 28530,
+      "kind": "new",
+      "expected_vb": [
+        5418,
+        6007
+      ],
+      "rng_steps": [
+        6585,
+        7755
+      ]
+    },
+    {
+      "round": 4,
+      "arm": "A",
+      "down_ms": [
+        0,
+        1500,
+        2162,
+        9794
+      ],
+      "hold_ms": 50,
+      "program": "clickSeq W100,+A,W50,-A,W1450,+A,W50,-A,W612,+PLUS,W50,-PLUS,W7582,+A,W50,-A",
+      "f2": 588,
+      "forecast": 11171,
+      "kind": "replay",
+      "expected_vb": [
+        5418,
+        6006
+      ],
+      "rng_steps": [
+        6585,
+        7753
+      ]
+    }
+  ],
+  "max_launches": 4,
+  "replace_misses": false,
+  "gate": {
+    "rfu": 1,
+    "story": 46,
+    "keyboard_reads": 0,
+    "name": "A",
+    "gender": "male",
+    "seed": "2CEE",
+    "require_six_signatures": true
+  },
+  "calibration": {
+    "source": "timer1-once-20261226-212610-356168",
+    "bracket": 6,
+    "entry": 101,
+    "exit": 78,
+    "hblank_reference": 84785,
+    "period": 1254,
+    "line": 1232
+  },
+  "model": "Known 11171 plus fixed pre-existing mGBA 28754 - 11395 when final A is one frame later.",
+  "score": "Every launch counts. Exact TID only. Report any mismatch against pre-fixed event VBs, RNG steps, identity, seed, story, sound, clocks and RFU separately. No inferred key counts certified."
+}

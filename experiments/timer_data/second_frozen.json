@@ -1,0 +1,62 @@
+[
+ {
+  "target": 12345,
+  "x": 2745,
+  "y": 3297,
+  "f2": 552,
+  "start_phase": 38515,
+  "min_phase": 54438,
+  "lower_tid": 12339,
+  "slot": 6,
+  "baseline": 12340,
+  "gap": 1,
+  "width": "232g",
+  "hold": 16,
+  "status": "predicted"
+ },
+ {
+  "target": 10000,
+  "x": 2769,
+  "y": 3640,
+  "f2": 871,
+  "start_phase": 51410,
+  "min_phase": 46877,
+  "lower_tid": 9995,
+  "slot": 5,
+  "baseline": 10001,
+  "gap": 6,
+  "width": "222f",
+  "hold": 15,
+  "status": "predicted"
+ },
+ {
+  "target": 65535,
+  "x": 2833,
+  "y": 3637,
+  "f2": 804,
+  "start_phase": 49663,
+  "min_phase": 46327,
+  "lower_tid": 65528,
+  "slot": 7,
+  "baseline": 65528,
+  "gap": 0,
+  "width": "2227",
+  "hold": 7,
+  "status": "predicted"
+ },
+ {
+  "target": 0,
+  "x": 2833,
+  "y": 3637,
+  "f2": 804,
+  "start_phase": 49663,
+  "min_phase": 46327,
+  "lower_tid": 65528,
+  "slot": 8,
+  "baseline": 65528,
+  "gap": 0,
+  "width": "222a",
+  "hold": 10,
+  "status": "predicted"
+ }
+]

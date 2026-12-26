@@ -1,0 +1,45 @@
+{
+  "player": "A",
+  "gender": "male",
+  "seed": 11502,
+  "entry": [
+    2665,
+    2689
+  ],
+  "exit": [
+    3272,
+    3273,
+    3274,
+    3275,
+    3276,
+    3277,
+    3278,
+    3279
+  ],
+  "control": "2222",
+  "one_change": {
+    "2322": -5,
+    "2232": 3,
+    "2223": -5
+  },
+  "comparisons": [
+    "fixed_d: x+y shift together",
+    "fixed_y: x shifted +24",
+    "one wider press"
+  ],
+  "rules": [
+    "Only 2665/* + 2689/3272 for fitting each ROM",
+    "for y>3272 use x=2665 read phase and x=2689 start phase, measured on the anchor only",
+    "width test compares with 2222, no measured holdout TID or phase as input",
+    "score exact separately from mod 16, and active hardware separately from ROM replay"
+  ],
+  "cost_ms": null,
+  "svc_extra_cycles": [
+    0,
+    16,
+    128,
+    2048,
+    16384
+  ],
+  "probe": "trace3"
+}

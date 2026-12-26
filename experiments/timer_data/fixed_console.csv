@@ -1,0 +1,5 @@
+﻿trial,hold_ms,seed,story,rfu,spans,indices,width_min,width_max,expected,actual,error,status,record_ms,reads
+1,50,2CEE,,,,,,,,,,流程偏帧,,19
+2,100,2CEE,47,1,,,,,,11207,,context_mismatch,154.934,44
+3,100,2CEE,46,1,"[90,130,588]","[6536,6709,6789,7705]",6,8,11172,11171,-1,prediction_miss,162.072,48
+4,50,2CEE,46,1,"[90,130,588]","[6536,6709,6789,7705]",2,4,11171,11171,0,baseline_repeat,92.457,47

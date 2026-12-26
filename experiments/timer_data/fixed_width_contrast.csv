@@ -1,0 +1,3 @@
+﻿base_source,base_round,probe_round,baseline,observed,delta,base_conditional,probe_conditional,extra_min,extra_max,possible_mod16,same_other_widths_compatible,first_three_widths_proven
+old,1,3,11171,11171,0,"[2,4]","[6,8]",2,6,"[1,2,6,7,12]",False,False
+fixed,4,3,11171,11171,0,"[2,4]","[6,8]",2,6,"[1,2,6,7,12]",False,False

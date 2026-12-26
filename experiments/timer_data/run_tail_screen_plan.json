@@ -1,0 +1,51 @@
+{
+ "targets": [
+  31415
+ ],
+ "skip": 4,
+ "pool": [
+  [
+   {
+    "target": 31415,
+    "x": 2897,
+    "y": 4534,
+    "f2": 1637,
+    "start_phase": 48798,
+    "min_phase": 54026,
+    "lower_tid": 31404,
+    "slot": 11
+   },
+   {
+    "target": 31415,
+    "x": 2721,
+    "y": 4383,
+    "f2": 1662,
+    "start_phase": 52034,
+    "min_phase": 47210,
+    "lower_tid": 31400,
+    "slot": 15
+   },
+   {
+    "target": 31415,
+    "x": 2785,
+    "y": 4493,
+    "f2": 1708,
+    "start_phase": 54073,
+    "min_phase": 38625,
+    "lower_tid": 31400,
+    "slot": 15
+   },
+   {
+    "target": 31415,
+    "x": 2785,
+    "y": 4531,
+    "f2": 1746,
+    "start_phase": 54073,
+    "min_phase": 46950,
+    "lower_tid": 31405,
+    "slot": 10
+   }
+  ]
+ ],
+ "rule": "first candidate whose character input window equals idle, no TID read"
+}

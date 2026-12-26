@@ -1,0 +1,76 @@
+[
+ {
+  "target": 1357,
+  "x": 2897,
+  "y": 3404,
+  "f2": 507,
+  "start_phase": 48798,
+  "min_phase": 45605,
+  "lower_tid": 1351,
+  "slot": 6,
+  "baseline": 611,
+  "gap": 64796,
+  "width": "222g",
+  "hold": 16,
+  "status": "off_window"
+ },
+ {
+  "target": 22222,
+  "x": 2897,
+  "y": 3541,
+  "f2": 644,
+  "start_phase": 48798,
+  "min_phase": 53349,
+  "lower_tid": 22215,
+  "slot": 7,
+  "baseline": 22228,
+  "gap": 13,
+  "width": "222g",
+  "hold": 16,
+  "status": "predicted",
+  "press_frames": [
+   2,
+   2,
+   2,
+   16
+  ],
+  "predicted_tid": 22222
+ },
+ {
+  "target": 31415,
+  "x": 2841,
+  "y": 3381,
+  "f2": 540,
+  "start_phase": 55066,
+  "min_phase": 52941,
+  "lower_tid": 31411,
+  "slot": 4,
+  "baseline": 31221,
+  "gap": 65346,
+  "width": "2228",
+  "hold": 8,
+  "status": "off_window"
+ },
+ {
+  "target": 54321,
+  "x": 2929,
+  "y": 3309,
+  "f2": 380,
+  "start_phase": 43036,
+  "min_phase": 49479,
+  "lower_tid": 54315,
+  "slot": 6,
+  "baseline": 54326,
+  "gap": 11,
+  "width": "2223",
+  "hold": 3,
+  "status": "predicted",
+  "press_frames": [
+   2,
+   2,
+   2,
+   3
+  ],
+  "predicted_tid": 54321
+ }
+]
