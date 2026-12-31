@@ -1,0 +1,18 @@
+{
+  "protocol": {
+    "target": "00000",
+    "other_seed_frame": 2516,
+    "seed": "8391",
+    "job": "SW 0 Axe 0 0 294 498 2516 1503 2565 Letters=96,246,306 Selects=120",
+    "raw": "2516 8391 1503 2565 00000 -1 True 37 53226 306 2 617,3296",
+    "source": "f24f512277317d0b7502859f5cf088a7018877e95651d6f0531ba75b9c76433e",
+    "offsets": [
+      94.5,
+      95.0,
+      95.3
+    ],
+    "unmodified_script": "f517bf449bfaaa36b7abd56cd4b6d15ddcf7898c935ea2e70ec394e48fc04943",
+    "note": "Second 3gen row with the same name and other timings. Limit to 3 cards, preserve a hit immediately. Scope is the local runner copies only."
+  },
+  "at": "2026-12-31T13:58:07.065879+08:00"
+}

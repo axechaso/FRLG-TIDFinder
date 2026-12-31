@@ -1,0 +1,10 @@
+{
+  "base": "29",
+  "sha": "34041fe03f2123f9370167cac004377fb5d273d83e6a56b92c86641968f350bb",
+  "count": 10,
+  "save": false,
+  "target": "00000",
+  "seed": 1885,
+  "offset": 95.0,
+  "rule": "10 subsequent cards only. Record even if off-seed, no adaptive changes. Continue after verified hits. Halt on safety checks."
+}

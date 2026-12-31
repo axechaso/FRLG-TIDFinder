@@ -1,0 +1,24 @@
+{
+  "protocol": {
+    "job": "SW 0 Axe 0 0 294 498 1885 1503 2565 Letters=96,246,306 Selects=120",
+    "raw": "1885 391B 1503 2565 00009 -1 True 38 53213 306 2 617,3296",
+    "source": "SW 0 Axe 0 0 294 498 2517 1503 2565 Letters=96,246,306 Selects=120",
+    "old": "2517 CC80 1503 2565 65485 -1 True 38 53273 306 2 617,3296",
+    "inputs": [
+      "21",
+      "24"
+    ],
+    "goal": "00000",
+    "calibrated": "00000",
+    "correction": -9,
+    "offsets": [
+      95.2,
+      95.0,
+      95.4,
+      95.1,
+      94.8,
+      95.3
+    ],
+    "note": "Position 38 and same F1/F2. Predict end phase 57756, start phase 53212. The uncorrected 3gen search gives 00009. The forecast is not an observation."
+  }
+}

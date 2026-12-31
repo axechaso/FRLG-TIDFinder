@@ -1,0 +1,18 @@
+{
+  "protocol": {
+    "target": "00000",
+    "seed": "1EBF",
+    "F": 2518,
+    "F2": 1440,
+    "job": "SW 0 Axe 0 0 294 498 2518 1503 1440 Letters=96,246,306 Selects=120",
+    "raw": "2518 1EBF 1503 1440 00000 -1 True 39 53258 306 2 617,3296",
+    "default": "2518 1EBF 1503 1440 00000 -1 True 39 53258 304 2 617,3296",
+    "offsets": [
+      93.3,
+      92.8,
+      93.2
+    ],
+    "note": "Two successful landings at 2518 with F2=2565. Preserve corresponding absolute title waits by subtracting 2 from the offsets. Same F1, name, Select and controls."
+  },
+  "at": "2026-12-31T14:24:32.634649+08:00"
+}

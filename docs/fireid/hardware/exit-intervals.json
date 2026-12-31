@@ -1,0 +1,741 @@
+{
+  "matched/01": [
+    {
+      "exit": 2721,
+      "guide": 480,
+      "F1": 1764,
+      "F2": 1374,
+      "k": 1239,
+      "queries": [
+        "SW 0 A 0 0 406 480 1964 1764 1374",
+        "SW 0 A 0 0 406 480 1964 1764 1374 Letters=95"
+      ],
+      "stock": "09673",
+      "value": "09673",
+      "placement_offset": 46932,
+      "error": -13
+    }
+  ],
+  "matched/02": [
+    {
+      "exit": 2720,
+      "guide": 479,
+      "F1": 2695,
+      "F2": 446,
+      "k": 1237,
+      "stock": "42965",
+      "value": "42965",
+      "source": [
+        "S_curve",
+        "H_pooled",
+        150,
+        0
+      ],
+      "error": -949
+    },
+    {
+      "exit": 2721,
+      "guide": 480,
+      "F1": 2694,
+      "F2": 446,
+      "k": 1239,
+      "stock": "42031",
+      "value": "42031",
+      "source": [
+        "S_table",
+        "H_curve",
+        122,
+        0
+      ],
+      "error": -15
+    }
+  ],
+  "matched/03": [
+    {
+      "exit": 2720,
+      "guide": 480,
+      "F1": 2694,
+      "F2": 545,
+      "k": 1239,
+      "stock": "58662",
+      "value": "58662",
+      "source": [
+        "S_table",
+        "H_pooled",
+        -36,
+        0
+      ],
+      "error": -9
+    }
+  ],
+  "matched/04": [
+    {
+      "exit": 2720,
+      "guide": 480,
+      "F1": 1765,
+      "F2": 1474,
+      "k": 1239,
+      "queries": [
+        "SW 0 A 0 0 406 480 1963 1765 1474",
+        "SW 0 A 0 0 406 480 1963 1765 1474 Letters=94"
+      ],
+      "stock": "58748",
+      "value": "58748",
+      "placement_offset": 40190,
+      "error": 12
+    }
+  ],
+  "matched/05": [
+    {
+      "exit": 2721,
+      "guide": 480,
+      "F1": 1759,
+      "F2": 1395,
+      "k": 1239,
+      "queries": [
+        "SW 0 A 0 0 406 480 1964 1759 1395",
+        "SW 0 A 0 0 406 480 1964 1759 1395 Letters=94"
+      ],
+      "stock": "25504",
+      "value": "25504",
+      "placement_offset": 38440,
+      "error": 20
+    }
+  ],
+  "matched/06": [
+    {
+      "exit": 2721,
+      "guide": 480,
+      "F1": 2803,
+      "F2": 351,
+      "k": 1239,
+      "stock": "25504",
+      "value": "25504",
+      "source": [
+        "S_table",
+        "H_pooled",
+        10,
+        0
+      ],
+      "error": 0
+    }
+  ],
+  "matched/07": [
+    {
+      "exit": 2721,
+      "guide": 480,
+      "F1": 2694,
+      "F2": 445,
+      "k": 1239,
+      "stock": "18625",
+      "value": "18625",
+      "source": [
+        "S_table",
+        "H_pooled",
+        122,
+        0
+      ],
+      "error": -23
+    }
+  ],
+  "matched/08": [
+    {
+      "exit": 2720,
+      "guide": 479,
+      "F1": 1766,
+      "F2": 1374,
+      "k": 1237,
+      "queries": [
+        "SW 0 A 0 0 406 479 1964 1766 1374",
+        "SW 0 A 0 0 406 479 1964 1766 1374 Letters=94"
+      ],
+      "stock": "23245",
+      "value": "23245",
+      "placement_offset": 40153,
+      "error": -4683
+    },
+    {
+      "exit": 2721,
+      "guide": 480,
+      "F1": 1765,
+      "F2": 1374,
+      "k": 1239,
+      "queries": [
+        "SW 0 A 0 0 406 480 1964 1765 1374",
+        "SW 0 A 0 0 406 480 1964 1765 1374 Letters=94"
+      ],
+      "stock": "18625",
+      "value": "18625",
+      "placement_offset": 40114,
+      "error": -63
+    }
+  ],
+  "matched/09": [
+    {
+      "exit": 2721,
+      "guide": 480,
+      "F1": 2803,
+      "F2": 351,
+      "k": 1239,
+      "stock": "25504",
+      "value": "25504",
+      "source": [
+        "S_table",
+        "H_pooled",
+        10,
+        0
+      ],
+      "error": 0
+    }
+  ],
+  "matched/10": [
+    {
+      "exit": 2722,
+      "guide": 480,
+      "F1": 1758,
+      "F2": 1395,
+      "k": 1239,
+      "queries": [
+        "SW 0 A 0 0 406 480 1965 1758 1395",
+        "SW 0 A 0 0 406 480 1965 1758 1395 Letters=95"
+      ],
+      "stock": "11495",
+      "value": "11495",
+      "placement_offset": 39395,
+      "error": 65
+    }
+  ],
+  "matched/11": [
+    {
+      "exit": 2721,
+      "guide": 480,
+      "F1": 1759,
+      "F2": 1395,
+      "k": 1239,
+      "queries": [
+        "SW 0 A 0 0 406 480 1964 1759 1395",
+        "SW 0 A 0 0 406 480 1964 1759 1395 Letters=94"
+      ],
+      "stock": "25504",
+      "value": "25504",
+      "placement_offset": 38440,
+      "error": 20
+    }
+  ],
+  "matched/12": [
+    {
+      "exit": 2720,
+      "guide": 479,
+      "F1": 2804,
+      "F2": 351,
+      "k": 1237,
+      "stock": "23530",
+      "value": "23530",
+      "source": [
+        "S_curve",
+        "H_curve",
+        -40,
+        0
+      ],
+      "error": 1974
+    },
+    {
+      "exit": 2721,
+      "guide": 480,
+      "F1": 2803,
+      "F2": 351,
+      "k": 1239,
+      "stock": "25504",
+      "value": "25504",
+      "source": [
+        "S_table",
+        "H_pooled",
+        10,
+        0
+      ],
+      "error": 0
+    }
+  ],
+  "steady/01": [
+    {
+      "exit": 2720,
+      "guide": 480,
+      "F1": 1762,
+      "F2": 1515,
+      "k": 1238,
+      "queries": [
+        "SW 0 A 0 0 405 480 1964 1762 1515",
+        "SW 0 A 0 0 405 480 1964 1762 1515 Letters=93"
+      ],
+      "stock": "38109",
+      "value": "38109",
+      "placement_offset": 39288,
+      "error": 26
+    }
+  ],
+  "steady/02": [
+    {
+      "exit": 2720,
+      "guide": 479,
+      "F1": 2918,
+      "F2": 359,
+      "k": 1237,
+      "stock": "37220",
+      "value": "37220",
+      "source": [
+        "S_curve",
+        "H_pooled",
+        32,
+        0
+      ],
+      "error": 2403
+    },
+    {
+      "exit": 2721,
+      "guide": 480,
+      "F1": 2917,
+      "F2": 359,
+      "k": 1239,
+      "stock": "39615",
+      "value": "39615",
+      "source": [
+        "S_table",
+        "H_pooled",
+        -22,
+        0
+      ],
+      "error": 8
+    }
+  ],
+  "steady/03": [
+    {
+      "exit": 2722,
+      "guide": 480,
+      "F1": 2683,
+      "F2": 429,
+      "k": 1240,
+      "stock": "51382",
+      "value": "51382",
+      "source": [
+        "S_table",
+        "H_pooled",
+        -24,
+        0
+      ],
+      "error": 2
+    }
+  ],
+  "steady/04": [
+    {
+      "exit": 2720,
+      "guide": 479,
+      "F1": 1758,
+      "F2": 1355,
+      "k": 1237,
+      "queries": [
+        "SW 0 A 0 0 406 479 1964 1758 1355",
+        "SW 0 A 0 0 406 479 1964 1758 1355 Letters=94"
+      ],
+      "stock": "01462",
+      "value": "01462",
+      "placement_offset": 39145,
+      "error": -15718
+    },
+    {
+      "exit": 2721,
+      "guide": 480,
+      "F1": 1757,
+      "F2": 1355,
+      "k": 1239,
+      "queries": [
+        "SW 0 A 0 0 406 480 1964 1757 1355",
+        "SW 0 A 0 0 406 480 1964 1757 1355 Letters=94"
+      ],
+      "stock": "51400",
+      "value": "51400",
+      "placement_offset": 47593,
+      "error": -120
+    }
+  ],
+  "steady/05": [
+    {
+      "exit": 2769,
+      "guide": 527,
+      "F1": 1709,
+      "F2": 1420,
+      "k": 1333,
+      "queries": [
+        "SW 0 A 0 0 406 527 1965 1709 1420",
+        "SW 0 A 0 0 406 527 1965 1709 1420 Letters=94"
+      ],
+      "stock": "35767",
+      "value": "35767",
+      "placement_offset": 44754,
+      "error": -74
+    }
+  ],
+  "steady/06": [
+    {
+      "exit": 2722,
+      "guide": 480,
+      "F1": 2683,
+      "F2": 493,
+      "k": 1239,
+      "stock": "05445",
+      "value": "05445",
+      "source": [
+        "S_table",
+        "H_pooled",
+        154,
+        0
+      ],
+      "error": 30
+    }
+  ],
+  "matched/B01": [
+    {
+      "exit": 2721,
+      "guide": 480,
+      "F1": 2916,
+      "F2": 360,
+      "k": 1240,
+      "stock": "57366",
+      "value": "57366",
+      "source": [
+        "S_curve",
+        "H_pooled",
+        -118,
+        0
+      ],
+      "error": 3
+    }
+  ],
+  "matched/B02": [
+    {
+      "exit": 2720,
+      "guide": 479,
+      "F1": 1761,
+      "F2": 1515,
+      "k": 1237,
+      "queries": [
+        "SW 0 A 0 0 406 479 1964 1761 1515",
+        "SW 0 A 0 0 406 479 1964 1761 1515 Letters=95"
+      ],
+      "stock": "39572",
+      "value": "39572",
+      "placement_offset": 39308,
+      "error": -6746
+    },
+    {
+      "exit": 2721,
+      "guide": 480,
+      "F1": 1760,
+      "F2": 1515,
+      "k": 1239,
+      "queries": [
+        "SW 0 A 0 0 406 480 1964 1760 1515",
+        "SW 0 A 0 0 406 480 1964 1760 1515 Letters=95"
+      ],
+      "stock": "32800",
+      "value": "32800",
+      "placement_offset": 39426,
+      "error": 26
+    }
+  ],
+  "matched/B03": [
+    {
+      "exit": 2721,
+      "guide": 480,
+      "F1": 1765,
+      "F2": 1474,
+      "k": 1239,
+      "queries": [
+        "SW 0 A 0 0 406 480 1964 1765 1474",
+        "SW 0 A 0 0 406 480 1964 1765 1474 Letters=94"
+      ],
+      "stock": "58820",
+      "value": "58820",
+      "placement_offset": 40114,
+      "error": -55
+    }
+  ],
+  "matched/B04": [
+    {
+      "exit": 2719,
+      "guide": 479,
+      "F1": 2695,
+      "F2": 546,
+      "k": 1236,
+      "stock": "11776",
+      "value": "11776",
+      "source": [
+        "S_curve",
+        "H_pooled",
+        2,
+        0
+      ],
+      "error": 161
+    },
+    {
+      "exit": 2720,
+      "guide": 480,
+      "F1": 2694,
+      "F2": 546,
+      "k": 1238,
+      "stock": "11936",
+      "value": "11936",
+      "source": [
+        "S_table",
+        "H_curve",
+        -26,
+        0
+      ],
+      "error": 1
+    }
+  ],
+  "matched/B05": [
+    {
+      "exit": 2721,
+      "guide": 480,
+      "F1": 1756,
+      "F2": 1355,
+      "k": 1240,
+      "queries": [
+        "SW 0 A 0 0 407 480 1963 1756 1355",
+        "SW 0 A 0 0 407 480 1963 1756 1355 Letters=94"
+      ],
+      "stock": "52142",
+      "value": "52142",
+      "placement_offset": 48889,
+      "error": 14
+    }
+  ],
+  "matched/B06": [
+    {
+      "exit": 2721,
+      "guide": 480,
+      "F1": 2682,
+      "F2": 429,
+      "k": 1240,
+      "stock": "51662",
+      "value": "51662",
+      "source": [
+        "S_curve",
+        "H_curve",
+        -76,
+        0
+      ],
+      "error": -20
+    }
+  ],
+  "matched/B07": [
+    {
+      "exit": 2722,
+      "guide": 480,
+      "F1": 2682,
+      "F2": 493,
+      "k": 1239,
+      "stock": "10102",
+      "value": "10102",
+      "source": [
+        "S_curve",
+        "H_curve",
+        -32,
+        0
+      ],
+      "error": 42
+    }
+  ],
+  "matched/B08": [
+    {
+      "exit": 2721,
+      "guide": 480,
+      "F1": 1757,
+      "F2": 1419,
+      "k": 1239,
+      "queries": [
+        "SW 0 A 0 0 406 480 1964 1757 1419",
+        "SW 0 A 0 0 406 480 1964 1757 1419 Letters=94"
+      ],
+      "stock": "05285",
+      "value": "05285",
+      "placement_offset": 47593,
+      "error": -127
+    }
+  ],
+  "matched/B09": [
+    {
+      "exit": 2721,
+      "guide": 480,
+      "F1": 1765,
+      "F2": 1374,
+      "k": 1239,
+      "queries": [
+        "SW 0 A 0 0 406 480 1964 1765 1374",
+        "SW 0 A 0 0 406 480 1964 1765 1374 Letters=94"
+      ],
+      "stock": "18625",
+      "value": "18625",
+      "placement_offset": 40114,
+      "error": -63
+    }
+  ],
+  "matched/B10": [
+    {
+      "exit": 2722,
+      "guide": 480,
+      "F1": 2694,
+      "F2": 445,
+      "k": 1239,
+      "stock": "18495",
+      "value": "18495",
+      "source": [
+        "S_table",
+        "H_pooled",
+        -8,
+        0
+      ],
+      "error": -12
+    }
+  ],
+  "matched/B11": [
+    {
+      "exit": 2721,
+      "guide": 480,
+      "F1": 1761,
+      "F2": 1515,
+      "k": 1239,
+      "queries": [
+        "SW 0 A 0 0 406 480 1964 1761 1515",
+        "SW 0 A 0 0 406 480 1964 1761 1515 Letters=94"
+      ],
+      "stock": "39615",
+      "value": "39615",
+      "placement_offset": 39258,
+      "error": -49
+    }
+  ],
+  "matched/B12": [
+    {
+      "exit": 2720,
+      "guide": 480,
+      "F1": 2917,
+      "F2": 360,
+      "k": 1239,
+      "stock": "56914",
+      "value": "56914",
+      "source": [
+        "S_table",
+        "H_pooled",
+        -14,
+        0
+      ],
+      "error": -18
+    }
+  ],
+  "matched/B13": [
+    {
+      "exit": 2721,
+      "guide": 480,
+      "F1": 2694,
+      "F2": 545,
+      "k": 1239,
+      "stock": "58820",
+      "value": "58820",
+      "source": [
+        "S_table",
+        "H_pooled",
+        122,
+        0
+      ],
+      "error": -9
+    }
+  ],
+  "matched/B14": [
+    {
+      "exit": 2721,
+      "guide": 480,
+      "F1": 1765,
+      "F2": 1474,
+      "k": 1239,
+      "queries": [
+        "SW 0 A 0 0 406 480 1964 1765 1474",
+        "SW 0 A 0 0 406 480 1964 1765 1474 Letters=94"
+      ],
+      "stock": "58820",
+      "value": "58820",
+      "placement_offset": 40114,
+      "error": -55
+    }
+  ],
+  "matched/B15": [
+    {
+      "exit": 2721,
+      "guide": 480,
+      "F1": 2683,
+      "F2": 429,
+      "k": 1239,
+      "stock": "51400",
+      "value": "51400",
+      "source": [
+        "S_table",
+        "H_pooled",
+        -6,
+        0
+      ],
+      "error": -7
+    }
+  ],
+  "matched/B16": [
+    {
+      "exit": 2722,
+      "guide": 480,
+      "F1": 1757,
+      "F2": 1354,
+      "k": 1240,
+      "queries": [
+        "SW 0 A 0 0 407 480 1964 1757 1354",
+        "SW 0 A 0 0 407 480 1964 1757 1354 Letters=94"
+      ],
+      "stock": "32507",
+      "value": "32507",
+      "placement_offset": 47794,
+      "error": 200
+    }
+  ],
+  "matched/B17": [
+    {
+      "exit": 2721,
+      "guide": 480,
+      "F1": 1757,
+      "F2": 1419,
+      "k": 1239,
+      "queries": [
+        "SW 0 A 0 0 406 480 1964 1757 1419",
+        "SW 0 A 0 0 406 480 1964 1757 1419 Letters=94"
+      ],
+      "stock": "05285",
+      "value": "05285",
+      "placement_offset": 47593,
+      "error": -127
+    }
+  ],
+  "matched/B18": [
+    {
+      "exit": 2721,
+      "guide": 480,
+      "F1": 2684,
+      "F2": 493,
+      "k": 1238,
+      "stock": "04181",
+      "value": "04181",
+      "source": [
+        "S_curve",
+        "H_curve",
+        12,
+        0
+      ],
+      "error": 5
+    }
+  ]
+}
